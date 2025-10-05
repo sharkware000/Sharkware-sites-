@@ -1,0 +1,110 @@
+/* ---------- Estilo Geral ---------- */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #ffffff;
+    color: #1a1a1a;
+    line-height: 1.6;
+}
+
+/* ---------- Cabeçalho ---------- */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: #f8f9fb;
+    border-bottom: 2px solid #0077ff;
+}
+
+.logo {
+    height: 55px;
+}
+
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #0077ff;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #0056cc;
+}
+
+/* ---------- Secção Principal ---------- */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(to right, #0077ff, #00aaff);
+    color: white;
+}
+
+.hero h1 {
+    font-size: 2.4em;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 1.1em;
+}
+
+/* ---------- Serviços ---------- */
+.servicos {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.servicos h2 {
+    color: #0077ff;
+    margin-bottom: 30px;
+    font-size: 2em;
+}
+
+.servicos ul {
+    list-style: none;
+    padding: 0;
+}
+
+.servicos li {
+    font-size: 1.1em;
+    margin: 12px 0;
+}
+
+/* ---------- Contato ---------- */
+.contato {
+    background-color: #f8f9fb;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.contato h2 {
+    color: #0077ff;
+    margin-bottom: 20px;
+}
+
+.botao-email {
+    display: inline-block;
+    background-color: #0077ff;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    margin-top: 15px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.botao-email:hover {
+    background-color: #0056cc;
+}
+
+/* ---------- Rodapé ---------- */
+footer {
+    background-color: #0077ff;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-size: 0.9em;
+}
